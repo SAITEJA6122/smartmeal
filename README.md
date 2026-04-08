@@ -80,6 +80,7 @@ smartmeal/
 3. Create a `.env` file in the `backend/` folder:
    ```env
    MONGO_URI=mongodb://localhost:27017/smartmeal
+   # Or use MongoDB Atlas: MONGO_URI=mongodb+srv://username:password@cluster.mongodb.net/smartmeal
    JWT_SECRET=your_secret_key_here
    PORT=5000
    ```
@@ -117,6 +118,37 @@ You can now run both the frontend and backend concurrently from the root directo
    ```bash
    npm run dev
    ```
+
+## 📚 Git Setup
+
+1. Initialize Git repository:
+   ```bash
+   git init
+   ```
+2. Create `.gitignore` file (already included in the project)
+3. Add and commit files:
+   ```bash
+   git add .
+   git commit -m "Initial commit"
+   ```
+4. (Optional) Push to GitHub/GitLab:
+   ```bash
+   git remote add origin <your-repo-url>
+   git push -u origin master
+   ```
+
+## 🚀 Deployment
+
+### Backend Deployment (e.g., Vercel, Heroku)
+1. Set environment variables in your deployment platform
+2. Build and deploy the backend
+
+### Frontend Deployment (e.g., Vercel, Netlify)
+1. Build the frontend:
+   ```bash
+   npm run build
+   ```
+2. Deploy the `dist` folder
 
 ## 🔐 Default Admin Credentials
 For testing purposes, you can use the following admin account:
