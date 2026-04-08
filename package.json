@@ -1,0 +1,20 @@
+{
+  "name": "full",
+  "version": "1.0.0",
+  "description": "SmartMeal is a full-stack food ordering web application built using the MERN stack. It provides a seamless experience for users to browse, search, and order food, while offering a robust dashboard for administrators to manage inventory and orders.",
+  "main": "index.js",
+  "scripts": {
+    "backend": "npm run dev --prefix backend",
+    "frontend": "npm run dev --prefix frontend",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "build": "npm install --prefix frontend && npm run build --prefix frontend && npm install --prefix backend",
+    "start": "node backend/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
